@@ -65,3 +65,13 @@ code {
 p.e {
     font-size: 30px;
 }
+
+.se {
+    appearance: base-select;
+    color: black;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid rgb(160, 160, 160);
+}

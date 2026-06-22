@@ -217,7 +217,6 @@
         <div><h2>&lt;fieldset&gt;&lt;/fieldset&gt;</h2>
             <fieldset class="e">
                 <legend>Personal Information</legend>
-
                 <label>Name:</label>
                 <input type="text">
                 <br>
@@ -255,7 +254,7 @@
         <div><h2>&lt;head&gt;&lt;/head&gt;</h2><abbr class="e">✗</abbr><p>Contains metadata and resources related to the document. It may include stylesheets, scripts, meta tags, and the page title.</p></div>
         <div><h2>&lt;header&gt;&lt;/header&gt;</h2>
             <header>
-                <p class="e">Start of page</p>
+                <h2 class="e">Start of page</h2>
             </header>
             <p>Represents introductory content for a page or section. It often contains logos, navigation menus, headings, or introductory information.</p></div>
         <div><h2>&lt;hgroup&gt;&lt;/hgroup&gt;</h2>
@@ -276,77 +275,400 @@
         <div><h2>&lt;input&gt;&lt;/input&gt;</h2>
             <input type="text" class="e"/>
             <p>Creates an input field that allows users to provide data. Depending on its <code>type</code>, it can accept text, passwords, files, dates, numbers, and more.</p></div>
-        <div><h2>&lt;ins&gt;&lt;/ins&gt;</h2><p>Marks text that has been added to a document. Browsers often display inserted text with an underline.</p></div>
-        <div><h2>&lt;kbd&gt;&lt;/kbd&gt;</h2><p>Represents keyboard input entered by a user. It is commonly used in documentation and tutorials to show key combinations or commands.</p></div>
-        <div><h2>&lt;label&gt;&lt;/label&gt;</h2><p>Provides a caption or label for a form control. It improves usability and accessibility by making form fields easier to identify.</p></div>
-        <div><h2>&lt;legend&gt;&lt;/legend&gt;</h2><p>Defines a caption for a group of form controls within a <code>&lt;fieldset&gt;</code>. It helps users understand the purpose of related input fields.</p></div>
-        <div><h2>&lt;li&gt;&lt;/li&gt;</h2><p>Represents an individual item in a list. It is used inside ordered (<code>&lt;ol&gt;</code>) and unordered (<code>&lt;ul&gt;</code>) lists.</p></div>
-        <div><h2>&lt;link&gt;&lt;/link&gt;</h2><p>Connects external resources to a document, such as CSS files, icons, or fonts. It is typically placed inside the <code>&lt;head&gt;</code> section.</p></div>
-        <div><h2>&lt;main&gt;&lt;/main&gt;</h2><p>Contains the primary content of a document. It should include the unique information that is directly related to the page's purpose.</p></div>
-        <div><h2>&lt;map&gt;&lt;/map&gt;</h2><p>Defines an image map that allows different areas of an image to be clickable. It works together with the <code>&lt;area&gt;</code> element.</p></div>
-        <div><h2>&lt;mark&gt;&lt;/mark&gt;</h2><p>Highlights text that is relevant or important in a specific context. Browsers usually display it with a colored background.</p></div>
-        <div><h2>&lt;marquee&gt;&lt;/marquee&gt;</h2><p>An obsolete tag that creates scrolling or moving text. Modern websites achieve such effects using CSS animations or JavaScript.</p></div>
-        <div><h2>&lt;menu&gt;&lt;/menu&gt;</h2><p>Represents a list of commands or actions available to the user. Its practical use in modern web development is limited.</p></div>
-        <div><h2>&lt;meta&gt;&lt;/meta&gt;</h2><p>Provides metadata about the document, such as character encoding, page description, keywords, and viewport settings. It is placed inside the <code>&lt;head&gt;</code> element.</p></div>
-        <div><h2>&lt;meter&gt;&lt;/meter&gt;</h2><p>Displays a scalar value within a known range. It is useful for showing ratings, battery levels, storage usage, or similar measurements.</p></div>
-        <div><h2>&lt;nav&gt;&lt;/nav&gt;</h2><p>Represents a section of navigation links. It is commonly used for menus, site navigation, and links to major sections of a website.</p></div>
-        <div><h2>&lt;nobr&gt;&lt;/nobr&gt;</h2><p>An obsolete element that prevents text from wrapping onto a new line. Modern CSS properties such as <code>white-space</code> should be used instead.</p></div>
-        <div><h2>&lt;noembed&gt;&lt;/noembed&gt;</h2><p>Provides alternative content for browsers that cannot display embedded objects. It acts as a fallback when <code>&lt;embed&gt;</code> is not supported.</p></div>
-        <div><h2>&lt;noframes&gt;&lt;/noframes&gt;</h2><p>Contains alternative content for browsers that do not support frames. It became obsolete when frame-based layouts were abandoned.</p></div>
-        <div><h2>&lt;noscript&gt;&lt;/noscript&gt;</h2><p>Displays content only when JavaScript is disabled or unavailable. It is often used to inform users that certain features require JavaScript.</p></div>
-        <div><h2>&lt;object&gt;&lt;/object&gt;</h2><p>Embeds external resources such as PDF files, multimedia content, or applications. It can also provide fallback content if the resource cannot be displayed.</p></div>
-        <div><h2>&lt;ol&gt;&lt;/ol&gt;</h2><p>Creates an ordered list in which each item is automatically numbered. It is commonly used for step-by-step instructions, rankings, or sequences where the order matters.</p></div>
-        <div><h2>&lt;optgroup&gt;&lt;/optgroup&gt;</h2><p>Groups related options within a <code>&lt;select&gt;</code> dropdown list. This helps organize large sets of choices and improves usability.</p></div>
-        <div><h2>&lt;option&gt;&lt;/option&gt;</h2><p>Defines an individual selectable option within a <code>&lt;select&gt;</code> or <code>&lt;datalist&gt;</code> element. Users can choose one or more options depending on the configuration.</p></div>
-        <div><h2>&lt;output&gt;&lt;/output&gt;</h2><p>Represents the result of a calculation or user action. It is often used in interactive forms, calculators, and dynamic web applications.</p></div>
-        <div><h2>&lt;p&gt;&lt;/p&gt;</h2><p>Defines a paragraph of text. It is one of the most commonly used HTML elements for organizing written content into readable sections.</p></div>
-        <div><h2>&lt;param&gt;&lt;/param&gt;</h2><p>An obsolete element used to pass parameters to objects embedded with the <code>&lt;object&gt;</code> tag. Modern web technologies rarely require its use.</p></div>
-        <div><h2>&lt;picture&gt;&lt;/picture&gt;</h2><p>Provides a flexible way to display responsive images. It allows developers to specify multiple image sources for different screen sizes, resolutions, or file formats.</p></div>
-        <div><h2>&lt;plaintext&gt;&lt;/plaintext&gt;</h2><p>An obsolete element that causes all following content to be displayed as plain text without interpreting HTML markup. It is no longer supported in modern web development.</p></div>
-        <div><h2>&lt;pre&gt;&lt;/pre&gt;</h2><p>Displays preformatted text exactly as written in the source code. Spaces, tabs, and line breaks are preserved, making it useful for code snippets and formatted text.</p></div>
-        <div><h2>&lt;progress&gt;&lt;/progress&gt;</h2><p>Displays the completion progress of a task. It is commonly used for file uploads, downloads, installations, and other processes with measurable progress.</p></div>
-        <div><h2>&lt;q&gt;&lt;/q&gt;</h2><p>Represents a short inline quotation within a sentence. Browsers typically add quotation marks automatically around its content.</p></div>
-        <div><h2>&lt;rb&gt;&lt;/rb&gt;</h2><p>Defines the base text within a Ruby annotation structure. It is mainly used in East Asian languages to provide pronunciation or explanatory notes.</p></div>
-        <div><h2>&lt;rp&gt;&lt;/rp&gt;</h2><p>Provides fallback text for browsers that do not support Ruby annotations. It is often used to display parentheses around annotation text.</p></div>
-        <div><h2>&lt;rt&gt;&lt;/rt&gt;</h2><p>Contains the pronunciation or explanation associated with Ruby text. It is commonly used to show phonetic guides for characters.</p></div>
-        <div><h2>&lt;rtc&gt;&lt;/rtc&gt;</h2><p>Groups multiple Ruby annotation texts together. It allows different types of annotations to be associated with the same base text.</p></div>
-        <div><h2>&lt;ruby&gt;&lt;/ruby&gt;</h2><p>Represents Ruby annotations used to provide pronunciation or explanatory information for East Asian characters. It is especially common in Japanese text.</p></div>
-        <div><h2>&lt;s&gt;&lt;/s&gt;</h2><p>Indicates text that is no longer accurate, relevant, or valid. Browsers usually display it with a strikethrough effect.</p></div>
-        <div><h2>&lt;samp&gt;&lt;/samp&gt;</h2><p>Represents sample output from a computer program or system. It is typically displayed using a monospace font.</p></div>
-        <div><h2>&lt;script&gt;&lt;/script&gt;</h2><p>Contains or links JavaScript code that adds interactivity and dynamic behavior to a web page. It can manipulate content, handle events, and communicate with servers.</p></div>
-        <div><h2>&lt;search&gt;&lt;/search&gt;</h2><p>A modern semantic element intended to represent a search section of a page. Browser support is still limited as it is a relatively new addition.</p></div>
-        <div><h2>&lt;section&gt;&lt;/section&gt;</h2><p>Defines a thematic section of a document. It helps organize content into meaningful parts such as chapters, topics, or content blocks.</p></div>
-        <div><h2>&lt;select&gt;&lt;/select&gt;</h2><p>Creates a dropdown list that allows users to select one or more options. It is widely used in forms for predefined choices.</p></div>
-        <div><h2>&lt;selectedcontent&gt;&lt;/selectedcontent&gt;</h2><p>An experimental HTML element designed to display selected content. It is still under development and not widely supported by browsers.</p></div>
-        <div><h2>&lt;slot&gt;&lt;/slot&gt;</h2><p>Defines a placeholder within a Web Component where external content can be inserted. It enables reusable and customizable component design.</p></div>
-        <div><h2>&lt;small&gt;&lt;/small&gt;</h2><p>Represents side comments, legal text, disclaimers, or supplementary information. Browsers typically display it in a smaller font size.</p></div>
-        <div><h2>&lt;source&gt;&lt;/source&gt;</h2><p>Specifies alternative media resources for elements such as <code>&lt;audio&gt;</code>, <code>&lt;video&gt;</code>, and <code>&lt;picture&gt;</code>. It allows browsers to choose the most</p></div>
-        <div><h2>&lt;span&gt;&lt;/span&gt;</h2><p>A generic inline container with no semantic meaning. It is commonly used for styling specific parts of text or manipulating them with JavaScript.</p></div>
-        <div><h2>&lt;strike&gt;&lt;/strike&gt;</h2><p>An obsolete element that displays text with a strikethrough. Modern HTML recommends using <code>&lt;s&gt;</code> or CSS instead.</p></div>
-        <div><h2>&lt;strong&gt;&lt;/strong&gt;</h2><p>Indicates that a piece of text has strong importance or seriousness. Browsers usually render it in bold, and assistive technologies may emphasize it when reading aloud.</p></div>
-        <div><h2>&lt;style&gt;&lt;/style&gt;</h2><p>Contains CSS rules that define the appearance of a web page. It can control colors, layouts, fonts, spacing, and other visual properties.</p></div>
-        <div><h2>&lt;sub&gt;&lt;/sub&gt;</h2><p>Displays text as subscript, positioned slightly below the baseline. It is commonly used in chemical formulas, mathematical expressions, and scientific notation.</p></div>
-        <div><h2>&lt;summary&gt;&lt;/summary&gt;</h2><p>Provides a visible heading for a <code>&lt;details&gt;</code> element. Users can click it to expand or collapse the associated content.</p></div>
-        <div><h2>&lt;sup&gt;&lt;/sup&gt;</h2><p>Displays text as superscript, positioned slightly above the baseline. It is often used for exponents, footnotes, and mathematical notation.</p></div>
-        <div><h2>&lt;table&gt;&lt;/table&gt;</h2><p>Creates a table for organizing data into rows and columns. It is useful for displaying structured information such as schedules, statistics, or reports.</p></div>
-        <div><h2>&lt;tbody&gt;&lt;/tbody&gt;</h2><p>Groups the main body rows of a table. It helps separate table data from headers and footers and improves table structure.</p></div>
-        <div><h2>&lt;td&gt;&lt;/td&gt;</h2><p>Defines a standard data cell within a table row. It contains the actual information displayed in the table.</p></div>
-        <div><h2>&lt;template&gt;&lt;/template&gt;</h2><p>Holds HTML content that is not rendered immediately when the page loads. The content can later be cloned and inserted dynamically using JavaScript.</p></div>
-        <div><h2>&lt;textarea&gt;&lt;/textarea&gt;</h2><p>Creates a multi-line text input field that allows users to enter larger amounts of text. It is commonly used for comments, messages, descriptions, and other long-form content.</p></div>
-        <div><h2>&lt;tfoot&gt;&lt;/tfoot&gt;</h2><p>Groups the footer rows of a table. It is typically used to display totals, summaries, or additional information related to the table data.</p></div>
-        <div><h2>&lt;th&gt;&lt;/th&gt;</h2><p>Defines a header cell within a table. Header cells describe the content of rows or columns and are usually displayed in bold by default.</p></div>
-        <div><h2>&lt;thead&gt;&lt;/thead&gt;</h2><p>Groups the header rows of a table. It helps organize table structure and makes large tables easier to read and maintain.</p></div>
-        <div><h2>&lt;time&gt;&lt;/time&gt;</h2><p>Represents a specific date, time, or duration in a machine-readable format. It helps browsers, search engines, and applications understand temporal information accurately.</p></div>
-        <div><h2>&lt;title&gt;&lt;/title&gt;</h2><p>Specifies the title of the HTML document. The title appears in the browser tab, bookmarks, and search engine results, making it important for usability and SEO.</p></div>
-        <div><h2>&lt;tr&gt;&lt;/tr&gt;</h2><p>Defines a row within a table. It serves as a container for table header cells (<code>&lt;th&gt;</code>) and data cells (<code>&lt;td&gt;</code>).</p></div>
-        <div><h2>&lt;track&gt;&lt;/track&gt;</h2><p>Provides timed text tracks for media elements such as <code>&lt;video&gt;</code> and <code>&lt;audio&gt;</code>. It is commonly used for subtitles, captions, descriptions, and translations.</p></div>
-        <div><h2>&lt;tt&gt;&lt;/tt&gt;</h2><p>An obsolete element that displays text in a monospace font. Modern HTML recommends using <code>&lt;code&gt;</code>, <code>&lt;kbd&gt;</code>, <code>&lt;samp&gt;</code>, or CSS styling instead.</p></div>
-        <div><h2>&lt;u&gt;&lt;/u&gt;</h2><p>Displays text with an underline. In HTML5, it is intended for text that requires visual annotation rather than simple decorative styling.</p></div>
-        <div><h2>&lt;ul&gt;&lt;/ul&gt;</h2><p>Creates an unordered list in which each item is marked with a bullet point. It is commonly used for menus, feature lists, and collections of related items.</p></div>
-        <div><h2>&lt;var&gt;&lt;/var&gt;</h2><p>Represents a variable, parameter, or placeholder value. It is frequently used in mathematical expressions, programming examples, and technical documentation.</p></div>
-        <div><h2>&lt;video&gt;&lt;/video&gt;</h2><p>Embeds video content directly into a web page. It supports playback controls, subtitles, multiple video formats, and various media-related features without requiring external plugins.</p></div>
-        <div><h2>&lt;wbr&gt;&lt;/wbr&gt;</h2><p>Suggests a possible line-break opportunity within a long word or string of text. It helps improve readability on narrow screens and responsive layouts.</p></div>
-        <div><h2>&lt;xmp&gt;&lt;/xmp&gt;</h2><p>An obsolete element that displays HTML code as plain text without parsing it as markup. Modern HTML replaces its functionality with combinations of <code>&lt;pre&gt;</code> and <code>&lt;code&gt;</code> elements.</p></div>
+        <div><h2>&lt;ins&gt;&lt;/ins&gt;</h2><p class="e"><ins>This</ins> text has been added</p><p>Marks text that has been added to a document. Browsers often display inserted text with an underline.</p></div>
+        <div><h2>&lt;kbd&gt;&lt;/kbd&gt;</h2><p class="e">Use command <kbd>help</kbd></p><p>Represents keyboard input entered by a user. It is commonly used in documentation and tutorials to show key combinations or commands.</p></div>
+        <div><h2>&lt;label&gt;&lt;/label&gt;</h2><label class="e">Label <input type="text" class="e"></label><p>Provides a caption or label for a form control. It improves usability and accessibility by making form fields easier to identify.</p></div>
+        <div><h2>&lt;legend&gt;&lt;/legend&gt;</h2>
+            <fieldset class="e">
+                <legend>Legend</legend>
+
+                <label>Name:</label>
+                <input type="text">
+                <br>
+                <label>Email:</label>
+                <input type="email">
+            </fieldset>
+            <p>Defines a caption for a group of form controls within a <code>&lt;fieldset&gt;</code>. It helps users understand the purpose of related input fields.</p></div>
+        <div><h2>&lt;li&gt;&lt;/li&gt;</h2>
+            <ol class="e">
+                <li>First</li>
+                <li>Second</li>
+            </ol>
+            <p>Represents an individual item in a list. It is used inside ordered (<code>&lt;ol&gt;</code>) and unordered (<code>&lt;ul&gt;</code>) lists.</p></div>
+        <div><h2>&lt;link&gt;&lt;/link&gt;</h2><abbr class="e">✗</abbr><p>Connects external resources to a document, such as CSS files, icons, or fonts. It is typically placed inside the <code>&lt;head&gt;</code> section.</p></div>
+        <div><h2>&lt;main&gt;&lt;/main&gt;</h2>
+            <main>
+                <h2 class="e">Main page content</h2>
+            </main>
+            <p>Contains the primary content of a document. It should include the unique information that is directly related to the page's purpose.</p></div>
+        <div><h2>&lt;map&gt;&lt;/map&gt;</h2>
+            <img
+                src="https://upload.wikimedia.org/wikipedia/commons/a/af/Tux.png"
+                alt="Tux Linux"
+                width="150"
+                usemap="#linuxmap">
+            <map name="linuxmap" class="e">
+                <area
+                    shape="rect"
+                    coords="35,10,115,75"
+                    href="https://github.com/torvalds/linux"
+                    alt="Linux Kernel"
+                    target="_blank">
+                <area
+                    shape="rect"
+                    coords="25,75,125,150"
+                    href="https://fedoraproject.org/"
+                    alt="Ubuntu"
+                    target="_blank">
+            </map>
+            <p>Defines an image map that allows different areas of an image to be clickable. It works together with the <code>&lt;area&gt;</code> element.</p></div>
+        <div><h2>&lt;mark&gt;&lt;/mark&gt;</h2>
+            <p class="e">The mark element <mark>highlights</mark> text</p>
+            <p>Highlights text that is relevant or important in a specific context. Browsers usually display it with a colored background.</p></div>
+        <div><h2>&lt;marquee&gt;&lt;/marquee&gt;</h2>
+            <marquee direction="up" class="e">Text will scroll from bottom to top</marquee>
+            <p>An obsolete tag that creates scrolling or moving text. Modern websites achieve such effects using CSS animations or JavaScript.</p></div>
+        <div><h2>&lt;menu&gt;&lt;/menu&gt;</h2>
+            <menu style="display: flex; list-style: none; gap: 15px;" class="e">
+                <li><button type="button">Get</button></li>
+                <li><button type="button">Create</button></li>
+                <li><button type="button">Update</button></li>
+                <li><button type="button">Delete</button></li>
+            </menu>
+            <p>Represents a list of commands or actions available to the user. Its practical use in modern web development is limited.</p></div>
+        <div><h2>&lt;meta&gt;&lt;/meta&gt;</h2><abbr class="e">✗</abbr><p>Provides metadata about the document, such as character encoding, page description, keywords, and viewport settings. It is placed inside the <code>&lt;head&gt;</code> element.</p></div>
+        <div><h2>&lt;meter&gt;&lt;/meter&gt;</h2>
+            <section class="e">
+                <label for="fuel">Fuel: </label>
+                <meter id="fuel" min="0" max="100" value="73"></meter>
+            </section>
+            <p>Displays a scalar value within a known range. It is useful for showing ratings, battery levels, storage usage, or similar measurements.</p></div>
+        <div><h2>&lt;nav&gt;&lt;/nav&gt;</h2>
+            <nav class="e">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Services</li>
+                </ul>
+            </nav>
+            <p>Represents a section of navigation links. It is commonly used for menus, site navigation, and links to major sections of a website.</p></div>
+        <div><h2>&lt;nobr&gt;&lt;/nobr&gt;</h2>
+            <nobr class="e">Line with no breaks</nobr>
+            <p>An obsolete element that prevents text from wrapping onto a new line. Modern CSS properties such as <code>white-space</code> should be used instead.</p></div>
+        <div><h2>&lt;noembed&gt;&lt;/noembed&gt;</h2><abbr class="e">✗</abbr><p>Provides alternative content for browsers that cannot display embedded objects. It acts as a fallback when <code>&lt;embed&gt;</code> is not supported.</p></div>
+        <div><h2>&lt;noframes&gt;&lt;/noframes&gt;</h2><abbr class="e">✗</abbr><p>Contains alternative content for browsers that do not support frames. It became obsolete when frame-based layouts were abandoned.</p></div>
+        <div><h2>&lt;noscript&gt;&lt;/noscript&gt;</h2>
+            <noscript class="e"><a href="https://fedoraproject.org/"></a></noscript>
+            <p class="e">The link will be displayed if scripts are disabled on the site.</p>
+            <p>Displays content only when JavaScript is disabled or unavailable. It is often used to inform users that certain features require JavaScript.</p></div>
+        <div><h2>&lt;object&gt;&lt;/object&gt;</h2>
+            <object type="video/webm" width="290" height="290" data="https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a7/How_to_make_video.webm/How_to_make_video.webm.1080p.vp9.webm"></object>
+            <p>Embeds external resources such as PDF files, multimedia content, or applications. It can also provide fallback content if the resource cannot be displayed.</p></div>
+        <div><h2>&lt;ol&gt;&lt;/ol&gt;</h2>
+            <ol class="e">
+                <li>First li</li>
+                <li>Second li</li>
+            </ol>
+            <p>Creates an ordered list in which each item is automatically numbered. It is commonly used for step-by-step instructions, rankings, or sequences where the order matters.</p></div>
+        <div><h2>&lt;optgroup&gt;&lt;/optgroup&gt;</h2>
+            <select class="e">
+                <optgroup label="OC">
+                    <option>Linux</option>
+                    <option>Windows</option>
+                </optgroup>
+                <optgroup label="Cars">
+                    <option>Reno</option>
+                    <option>Volvo</option>
+                </optgroup>
+            </select>
+            <p>Groups related options within a <code>&lt;select&gt;</code> dropdown list. This helps organize large sets of choices and improves usability.</p></div>
+        <div><h2>&lt;option&gt;&lt;/option&gt;</h2>
+            <select class="e">
+                <option>Linux</option>
+                <option>Windows</option>
+            </select>
+            <p>Defines an individual selectable option within a <code>&lt;select&gt;</code> or <code>&lt;datalist&gt;</code> element. Users can choose one or more options depending on the configuration.</p></div>
+        <div><h2>&lt;output&gt;&lt;/output&gt;</h2>
+            <form class="e" id="cal">
+                <input type="number" id="b" name="b" value="50" width="50" class="e"> +
+                <input type="number" id="a" name="a" value="20" width="50" class="e"> =
+                <output name="result" for="a b">70</output>
+            </form>
+            <p>Represents the result of a calculation or user action. It is often used in interactive forms, calculators, and dynamic web applications.</p></div>
+        <div><h2>&lt;p&gt;&lt;/p&gt;</h2><p class="e">Paragraph</p><p>Defines a paragraph of text. It is one of the most commonly used HTML elements for organizing written content into readable sections.</p></div>
+        <div><h2>&lt;param&gt;&lt;/param&gt;</h2><abbr class="e">✗</abbr><p>An obsolete element used to pass parameters to objects embedded with the <code>&lt;object&gt;</code> tag. Modern web technologies rarely require its use.</p></div>
+        <div><h2>&lt;picture&gt;&lt;/picture&gt;</h2>
+            <picture>
+                <source srcset="https://upload.wikimedia.org/wikipedia/commons/a/af/Tux.png" media="(orientation: portrait)">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Tux.png" width="190" height="190">
+            </picture>
+            <p>Provides a flexible way to display responsive images. It allows developers to specify multiple image sources for different screen sizes, resolutions, or file formats.</p></div>
+        <div><h2>&lt;plaintext&gt;&lt;/plaintext&gt;</h2><abbr class="e">✗</abbr><p>An obsolete element that causes all following content to be displayed as plain text without interpreting HTML markup. It is no longer supported in modern web development.</p></div>
+        <div><h2>&lt;pre&gt;&lt;/pre&gt;</h2>
+    <pre>
+    |    |  |
+    |    |  |
+    |----|  |
+    |    |  |
+    |    |  |       
+    </pre>
+            <p>Displays preformatted text exactly as written in the source code. Spaces, tabs, and line breaks are preserved, making it useful for code snippets and formatted text.</p></div>
+        <div><h2>&lt;progress&gt;&lt;/progress&gt;</h2>
+            <progress max="100" value="70"></progress>
+            <p>Displays the completion progress of a task. It is commonly used for file uploads, downloads, installations, and other processes with measurable progress.</p></div>
+        <div><h2>&lt;q&gt;&lt;/q&gt;</h2><p class="e"><q>Talk is cheap. Show me the code.</q> Linus Torvalds</p><p>Represents a short inline quotation within a sentence. Browsers typically add quotation marks automatically around its content.</p></div>
+        <div><h2>&lt;rb&gt;&lt;/rb&gt;</h2>
+            <ruby class="e">
+                <rb>漢</rb><rb>字 </rb><rp>(</rp><rt>kan</rt><rt>ji</rt><rp>)</rp>
+            </ruby>
+            <p>Defines the base text within a Ruby annotation structure. It is mainly used in East Asian languages to provide pronunciation or explanatory notes.</p></div>
+        <div><h2>&lt;rp&gt;&lt;/rp&gt;</h2>
+            <ruby class="e">
+                漢 <rp>(</rp><rt>kan</rt><rp>)</rp> 字 <rp>(</rp><rt>ji</rt><rp>)</rp>
+            </ruby>
+            <p>Provides fallback text for browsers that do not support Ruby annotations. It is often used to display parentheses around annotation text.</p></div>
+        <div><h2>&lt;rt&gt;&lt;/rt&gt;</h2>
+            <ruby class="e">
+                漢 <rp>(</rp><rt>kan</rt><rp>)</rp> 字 <rp>(</rp><rt>ji</rt><rp>)</rp>
+            </ruby>
+            <p>Contains the pronunciation or explanation associated with Ruby text. It is commonly used to show phonetic guides for characters.</p></div>
+        <div><h2>&lt;rtc&gt;&lt;/rtc&gt;</h2>
+            <ruby class="e">
+                <rbc>
+                <rb>旧</rb><rt>jiù</rt> <rb>金</rb><rt>jīn</rt> <rb>山</rb><rt>shān</rt>
+                </rbc>
+                <rtc>San Francisco</rtc>
+            </ruby>
+            <p>Groups multiple Ruby annotation texts together. It allows different types of annotations to be associated with the same base text.</p></div>
+        <div><h2>&lt;ruby&gt;&lt;/ruby&gt;</h2>
+            <ruby class="e">
+                <rb>漢</rb><rb>字 </rb><rp>(</rp><rt>kan</rt><rt>ji</rt><rp>)</rp>
+            </ruby>
+            <p>Represents Ruby annotations used to provide pronunciation or explanatory information for East Asian characters. It is especially common in Japanese text.</p></div>
+        <div><h2>&lt;s&gt;&lt;/s&gt;</h2><p class="e"><s>200$</s><br>50$</p><p>Indicates text that is no longer accurate, relevant, or valid. Browsers usually display it with a strikethrough effect.</p></div>
+        <div><h2>&lt;samp&gt;&lt;/samp&gt;</h2><samp class="e">404 Not found</samp><p>Represents sample output from a computer program or system. It is typically displayed using a monospace font.</p></div>
+        <div><h2>&lt;script&gt;&lt;/script&gt;</h2><abbr class="e">✗</abbr><p>Contains or links JavaScript code that adds interactivity and dynamic behavior to a web page. It can manipulate content, handle events, and communicate with servers.</p></div>
+        <div><h2>&lt;search&gt;&lt;/search&gt;</h2><search class="e">
+            <form>
+                <input type="search">
+            </form>
+        </search><p>A modern semantic element intended to represent a search section of a page. Browser support is still limited as it is a relatively new addition.</p></div>
+        <div><h2>&lt;section&gt;&lt;/section&gt;</h2>
+            <section>
+                <h2 class="e">Introduction</h2>
+                <p class="e">Main text</p>
+            </section>
+            <p>Defines a thematic section of a document. It helps organize content into meaningful parts such as chapters, topics, or content blocks.</p></div>
+        <div><h2>&lt;select&gt;&lt;/select&gt;</h2>
+            <select class="e">
+                <option>Linux</option>
+                <option>Windows</option>
+            </select>
+            <p>Creates a dropdown list that allows users to select one or more options. It is widely used in forms for predefined choices.</p></div>
+        <div><h2>&lt;selectedcontent&gt;&lt;/selectedcontent&gt;</h2>
+            <select class="e se">
+                <button><selectedcontent></selectedcontent></button>
+                <option value="linux">Linux</option>
+                <option value="windows">Windows</option>
+            </select>
+            <p>An experimental HTML element designed to display selected content. It is still under development and not widely supported by browsers.</p></div>
+        <div><h2>&lt;slot&gt;&lt;/slot&gt;</h2>
+            <slot-el class="e"></slot-el>
+            <slot-el class="e">My title</slot-el>
+            <p>Defines a placeholder within a Web Component where external content can be inserted. It enables reusable and customizable component design.</p></div>
+        <div><h2>&lt;small&gt;&lt;/small&gt;</h2><small>Small content</small><p>Represents side comments, legal text, disclaimers, or supplementary information. Browsers typically display it in a smaller font size.</p></div>
+        <div><h2>&lt;source&gt;&lt;/source&gt;</h2>
+            <audio controls class="e">
+                <source src="https://zvuki-tut.ru/samples/Pingviny.mp3"
+                        type="audio/mpeg">
+            </audio>
+            <p>Specifies alternative media resources for elements such as <code>&lt;audio&gt;</code>, <code>&lt;video&gt;</code>, and <code>&lt;picture&gt;</code>. It allows browsers to choose the most</p></div>
+        <div><h2>&lt;span&gt;&lt;/span&gt;</h2><p class="e">Text and <span style="color: red;">span</span></p><p>A generic inline container with no semantic meaning. It is commonly used for styling specific parts of text or manipulating them with JavaScript.</p></div>
+        <div><h2>&lt;strike&gt;&lt;/strike&gt;</h2><p class="e"><strike>200$</strike><br>50$</p><p>An obsolete element that displays text with a strikethrough. Modern HTML recommends using <code>&lt;s&gt;</code> or CSS instead.</p></div>
+        <div><h2>&lt;strong&gt;&lt;/strong&gt;</h2><p class="e">Text and <strong>strong</strong></p><p>Indicates that a piece of text has strong importance or seriousness. Browsers usually render it in bold, and assistive technologies may emphasize it when reading aloud.</p></div>
+        <div><h2>&lt;style&gt;&lt;/style&gt;</h2><abbr class="e">✗</abbr><p>Contains CSS rules that define the appearance of a web page. It can control colors, layouts, fonts, spacing, and other visual properties.</p></div>
+        <div><h2>&lt;sub&gt;&lt;/sub&gt;</h2><p class="e">H<sub>2</sub>O</p><p>Displays text as subscript, positioned slightly below the baseline. It is commonly used in chemical formulas, mathematical expressions, and scientific notation.</p></div>
+        <div><h2>&lt;summary&gt;&lt;/summary&gt;</h2>
+            <details class="e">
+                <summary>Linux</summary>
+                Free and open source operating system
+            </details>
+            <p>Provides a visible heading for a <code>&lt;details&gt;</code> element. Users can click it to expand or collapse the associated content.</p></div>
+        <div><h2>&lt;sup&gt;&lt;/sup&gt;</h2><p class="e">a<sup>2</sup> - b<sup>2</sup> = (a + b)(a - b)</p><p>Displays text as superscript, positioned slightly above the baseline. It is often used for exponents, footnotes, and mathematical notation.</p></div>
+        <div><h2>&lt;table&gt;&lt;/table&gt;</h2>
+            <table class="e">
+                <thead>
+                    <th scope="col">Person</th>
+                    <th scope="col">Age</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Richard</th>
+                        <td>14</td>
+                    </tr>
+                    <tr>
+                        <th>Tom</th>
+                        <td>73</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>Creates a table for organizing data into rows and columns. It is useful for displaying structured information such as schedules, statistics, or reports.</p></div>
+        <div><h2>&lt;tbody&gt;&lt;/tbody&gt;</h2>
+            <table class="e">
+                <thead>
+                    <th scope="col">Person</th>
+                    <th scope="col">Age</th>
+                </thead>
+                <tbody style="background-color: red;">
+                    <tr>
+                        <th>Richard</th>
+                        <td>14</td>
+                    </tr>
+                    <tr>
+                        <th>Tom</th>
+                        <td>73</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>Groups the main body rows of a table. It helps separate table data from headers and footers and improves table structure.</p></div>
+        <div><h2>&lt;td&gt;&lt;/td&gt;</h2>
+            <table class="e">
+                <thead>
+                    <th scope="col">Person</th>
+                    <th scope="col">Age</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Richard</th>
+                        <td style="background-color: red;">14 <- td</td>
+                    </tr>
+                    <tr>
+                        <th>Tom</th>
+                        <td style="background-color: red;">73</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>Defines a standard data cell within a table row. It contains the actual information displayed in the table.</p></div>
+        <div><h2>&lt;template&gt;&lt;/template&gt;</h2>
+            <template id="temp">
+                <h3 class="title">Title</h3>
+            </template>
+            <section class="e" id="cont"></section>
+            <p>Holds HTML content that is not rendered immediately when the page loads. The content can later be cloned and inserted dynamically using JavaScript.</p></div>
+        <div><h2>&lt;textarea&gt;&lt;/textarea&gt;</h2>
+            <textarea class="e" cols="3" rows="5">
+                Textarea
+            </textarea>
+            <p>Creates a multi-line text input field that allows users to enter larger amounts of text. It is commonly used for comments, messages, descriptions, and other long-form content.</p></div>
+        <div><h2>&lt;tfoot&gt;&lt;/tfoot&gt;</h2>
+            <table class="e">
+                <thead>
+                    <th scope="col">Person</th>
+                    <th scope="col">Age</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Richard</th>
+                        <td>14</td>
+                    </tr>
+                    <tr>
+                        <th>Tom</th>
+                        <td>73</td>
+                    </tr>
+                </tbody>
+                <tfoot style="background-color: red;">
+                    <th scope="col">Persons</th>
+                    <th scope="col">2</th>
+                </tfoot>
+            </table>
+            <p>Groups the footer rows of a table. It is typically used to display totals, summaries, or additional information related to the table data.</p></div>
+        <div><h2>&lt;th&gt;&lt;/th&gt;</h2>
+            <table class="e">
+                <thead>
+                    <th scope="col">Person</th>
+                    <th scope="col">Age</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th style="background-color: red;">Richard</th>
+                        <td>14</td>
+                    </tr>
+                    <tr>
+                        <th style="background-color: red;">Tom</th>
+                        <td>73</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>Defines a header cell within a table. Header cells describe the content of rows or columns and are usually displayed in bold by default.</p></div>
+        <div><h2>&lt;thead&gt;&lt;/thead&gt;</h2>
+            <table class="e">
+                <thead style="background-color: red;">
+                    <th scope="col">Person</th>
+                    <th scope="col">Age </th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Richard</th>
+                        <td>14</td>
+                    </tr>
+                    <tr>
+                        <th>Tom</th>
+                        <td>73</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>Groups the header rows of a table. It helps organize table structure and makes large tables easier to read and maintain.</p></div>
+        <div><h2>&lt;time&gt;&lt;/time&gt;</h2>
+            <time datetime="2026-03-24" class="e">March 24</time>
+            <p>Represents a specific date, time, or duration in a machine-readable format. It helps browsers, search engines, and applications understand temporal information accurately.</p></div>
+        <div><h2>&lt;title&gt;&lt;/title&gt;</h2><abbr class="e">✗</abbr><p>Specifies the title of the HTML document. The title appears in the browser tab, bookmarks, and search engine results, making it important for usability and SEO.</p></div>
+        <div><h2>&lt;tr&gt;&lt;/tr&gt;</h2>
+            <table class="e">
+                <thead>
+                    <th scope="col">Person</th>
+                    <th scope="col">Age </th>
+                </thead>
+                <tbody>
+                    <tr style="background-color: red;">
+                        <th>Richard</th>
+                        <td>14</td>
+                    </tr>
+                    <tr style="background-color: red;">
+                        <th>Tom</th>
+                        <td>73</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>Defines a row within a table. It serves as a container for table header cells (<code>&lt;th&gt;</code>) and data cells (<code>&lt;td&gt;</code>).</p></div>
+        <div><h2>&lt;track&gt;&lt;/track&gt;</h2>
+            <video controls width="290" height="163">
+                <source type="video/webm" src="https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a7/How_to_make_video.webm/How_to_make_video.webm.1080p.vp9.webm">
+            </video>
+            <p>Provides timed text tracks for media elements such as <code>&lt;video&gt;</code> and <code>&lt;audio&gt;</code>. It is commonly used for subtitles, captions, descriptions, and translations.</p></div>
+        <div><h2>&lt;tt&gt;&lt;/tt&gt;</h2>
+            <tt class="e">set localecho<br>Local Echo is on</tt>
+            <p>An obsolete element that displays text in a monospace font. Modern HTML recommends using <code>&lt;code&gt;</code>, <code>&lt;kbd&gt;</code>, <code>&lt;samp&gt;</code>, or CSS styling instead.</p></div>
+        <div><h2>&lt;u&gt;&lt;/u&gt;</h2><u class="e" style="text-decoration: red wavy underline;">Helo</u><p>Displays text with an underline. In HTML5, it is intended for text that requires visual annotation rather than simple decorative styling.</p></div>
+        <div><h2>&lt;ul&gt;&lt;/ul&gt;</h2>
+            <ul class="e">
+                <li>First</li>
+                <li>Second</li>
+            </ul>
+            <p>Creates an unordered list in which each item is marked with a bullet point. It is commonly used for menus, feature lists, and collections of related items.</p></div>
+        <div><h2>&lt;var&gt;&lt;/var&gt;</h2><p class="E"><var class="e">V</var> = <var class="e">l</var> * <var class="e">w</var> * <var class="e">h</var></p><p>Represents a variable, parameter, or placeholder value. It is frequently used in mathematical expressions, programming examples, and technical documentation.</p></div>
+        <div><h2>&lt;video&gt;&lt;/video&gt;</h2>
+            <video controls width="290" height="163">
+                <source type="video/webm" src="https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a7/How_to_make_video.webm/How_to_make_video.webm.1080p.vp9.webm">
+            </video>
+            <p>Embeds video content directly into a web page. It supports playback controls, subtitles, multiple video formats, and various media-related features without requiring external plugins.</p></div>
+        <div><h2>&lt;wbr&gt;&lt;/wbr&gt;</h2>
+            <p class="e">
+                Fernstraßen<wbr />bau<wbr />privat<wbr />finanzierungs<wbr />gesetz
+            </p>
+            <p>Suggests a possible line-break opportunity within a long word or string of text. It helps improve readability on narrow screens and responsive layouts.</p></div>
+        <div><h2>&lt;xmp&gt;&lt;/xmp&gt;</h2>
+            <xmp class="e"><b>Ingoring tags</b></xmp>
+            <p>An obsolete element that displays HTML code as plain text without parsing it as markup. Modern HTML replaces its functionality with combinations of <code>&lt;pre&gt;</code> and <code>&lt;code&gt;</code> elements.</p></div>
     </section>
     <script src="script.js"></script>
 </body>
